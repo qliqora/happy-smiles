@@ -4,26 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<script>
-/* Demo expiry: this demo stops working after 6 December 2026, 00:00 Pakistan time (Asia/Karachi, UTC+5). */
-(function () {
-  var EXPIRY_UTC = Date.UTC(2026, 11, 5, 19, 0, 0); /* = 2026-12-06 00:00 Asia/Karachi */
-  if (Date.now() >= EXPIRY_UTC) {
-    document.documentElement.classList.add("demo-expired");
-    document.addEventListener("DOMContentLoaded", function () {
-      document.title = "Demo expired";
-      document.body.innerHTML =
-        '<main style="visibility:visible;position:fixed;inset:0;z-index:9999;background:#0B1F3A;color:#FAF4E6;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 24px;font-family:\'Segoe UI\',system-ui,sans-serif;">' +
-          '<div style="width:56px;height:1px;background:#C9A227;margin-bottom:28px;"></div>' +
-          '<h1 style="font-family:Georgia,serif;font-weight:600;font-size:clamp(2rem,7vw,3rem);line-height:1.15;margin:0 0 14px;">This demo has expired.</h1>' +
-          '<p style="font-size:1rem;line-height:1.6;color:#F3E3B0;margin:0;max-width:420px;">This demo link was active for a limited time. Please contact Qliqora to view it again.</p>' +
-          '<div style="width:56px;height:1px;background:#C9A227;margin-top:28px;"></div>' +
-        '</main>';
-    });
-  }
-})();
-</script>
-<style>html.demo-expired body{visibility:hidden}</style>
 <link rel="icon" href="data:,">
 <title>Happy Smiles Floating Restaurant — Dhow Cruise Dubai Creek</title>
 <meta name="description" content="Happy Smiles Floating Restaurant — dinner cruises on Dubai Creek. Book your sunset or dinner cruise online in one minute. Boarding at Deira Creek, Dubai.">
